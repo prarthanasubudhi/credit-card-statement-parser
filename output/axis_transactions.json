@@ -1,0 +1,170 @@
+[
+  {
+    "Date":"02-04-2023",
+    "Particulars":"Pay\/ONSPG202",
+    "Debit":"9170.00",
+    "Credit":"1266873.70",
+    "Balance":"115"
+  },
+  {
+    "Date":"03-04-2023",
+    "Particulars":"PAYMENTSSERVICESLIM",
+    "Debit":"21000.00",
+    "Credit":"1287873.70",
+    "Balance":"248"
+  },
+  {
+    "Date":"03-04-2023",
+    "Particulars":"057578 29325130CARDAXISLCC 057578",
+    "Debit":"26831.18",
+    "Credit":"1261042.52",
+    "Balance":"115"
+  },
+  {
+    "Date":"04-04-2023",
+    "Particulars":"PAYMENTS SERVICES LIM",
+    "Debit":"42000.00",
+    "Credit":"1303042.52",
+    "Balance":"248"
+  },
+  {
+    "Date":"05-04-2023",
+    "Particulars":"PAYMENTS SERVICES LIM",
+    "Debit":"21000.00",
+    "Credit":"1324042.52",
+    "Balance":"248"
+  },
+  {
+    "Date":"BRN-CLG-CHQ",
+    "Particulars":"PAID",
+    "Debit":"TO",
+    "Credit":"Mrs",
+    "Balance":"MAYA"
+  },
+  {
+    "Date":"05-04-2023",
+    "Particulars":"57576 VISHNU\/BANK OF MAHARA",
+    "Debit":"3770.00",
+    "Credit":"1320272.52",
+    "Balance":"2567"
+  },
+  {
+    "Date":"05-04-2023",
+    "Particulars":"147451 OKA \/BANK O",
+    "Debit":"220000.00",
+    "Credit":"1100272.52",
+    "Balance":"115"
+  },
+  {
+    "Date":"05-04-2023",
+    "Particulars":"57579 29325132CARDAXISLCC 034790",
+    "Debit":"6465.00",
+    "Credit":"1093807.52",
+    "Balance":"115"
+  },
+  {
+    "Date":"06-04-2023",
+    "Particulars":"PAYMENTS SERVICES LIM",
+    "Debit":"17400.00",
+    "Credit":"1111207.52",
+    "Balance":"248"
+  },
+  {
+    "Date":"06-04-2023",
+    "Particulars":"SOLUTION PVT",
+    "Debit":"64000.00",
+    "Credit":"1175207.52",
+    "Balance":"248"
+  },
+  {
+    "Date":"07-04-2023",
+    "Particulars":"PAYMENTS SERVICES LIM",
+    "Debit":"2700.00",
+    "Credit":"1177907.52",
+    "Balance":"248"
+  },
+  {
+    "Date":"08-04-2023",
+    "Particulars":"B\/journal",
+    "Debit":"100.00",
+    "Credit":"1178007.52",
+    "Balance":"115"
+  },
+  {
+    "Date":"09-04-2023",
+    "Particulars":"PAYMENTS SERVICES LIM",
+    "Debit":"30300.00",
+    "Credit":"1208307.52",
+    "Balance":"248"
+  },
+  {
+    "Date":"09-04-2023",
+    "Particulars":"PANT\/TPARTYTRANSFER",
+    "Debit":"100.00",
+    "Credit":"1208407.52",
+    "Balance":"037"
+  },
+  {
+    "Date":"10-04-2023",
+    "Particulars":"PAYMENTS SERVICES LIM",
+    "Debit":"11500.00",
+    "Credit":"1219907.52",
+    "Balance":"248"
+  },
+  {
+    "Date":"11-04-2023",
+    "Particulars":"PAYMENTS SERVICES LIM",
+    "Debit":"9300.00",
+    "Credit":"1229207.52",
+    "Balance":"248"
+  },
+  {
+    "Date":"11-04-2023",
+    "Particulars":"By Clg 480543 074 Pune",
+    "Debit":"100.00",
+    "Credit":"1229307.52",
+    "Balance":"2567"
+  },
+  {
+    "Date":"11-04-2023",
+    "Particulars":"Ba\/courier",
+    "Debit":"150.00",
+    "Credit":"1229457.52",
+    "Balance":"115"
+  },
+  {
+    "Date":"11-04-2023",
+    "Particulars":"BANK\/courier",
+    "Debit":"100.00",
+    "Credit":"1229557.52",
+    "Balance":"115"
+  },
+  {
+    "Date":"12-04-2023",
+    "Particulars":"PAYMENTS SERVICES LIM",
+    "Debit":"6200.00",
+    "Credit":"1235757.52",
+    "Balance":"248"
+  },
+  {
+    "Date":"12-04-2023",
+    "Particulars":"Ban\/Payment",
+    "Debit":"100.00",
+    "Credit":"1235857.52",
+    "Balance":"115"
+  },
+  {
+    "Date":"13-04-2023",
+    "Particulars":"PAYMENTS SERVICES LIM",
+    "Debit":"13200.00",
+    "Credit":"1249057.52",
+    "Balance":"248"
+  },
+  {
+    "Date":"13-04-2023",
+    "Particulars":"SAK\/CASH DEP\/SAK339763364\/1041\/SELF",
+    "Debit":"88200.00",
+    "Credit":"1337257.52",
+    "Balance":"1041"
+  }
+]

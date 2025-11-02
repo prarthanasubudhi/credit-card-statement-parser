@@ -1,0 +1,8 @@
+pdfplumber
+PyPDF2
+tabula-py
+pandas
+camelot-py
+pytesseract
+python-dotenv
+opencv-python
