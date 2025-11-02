@@ -1,8 +1,3 @@
-Got it! I’ve updated the README to **mention the scarcity of real PDFs online** and clarify that **currently only Axis Bank is implemented**, but the structure supports adding the other banks. Here’s the revised version ready to paste:
-
----
-
-```markdown
 # Axis Bank Statement Parser with JSON and CSV Output Files
 
 **One-line description:**  
@@ -117,7 +112,7 @@ json
 
 ## Supported Banks (Planned)
 
-* Axis Bank ✅ (Implemented)
+* Axis Bank (Implemented)
 * Kotak Mahindra Bank
 * HDFC Bank
 * ICICI Bank
@@ -184,7 +179,7 @@ json
 
 **Prarthana Subudhi**
 Email: prarthana.subudhi70@nmims.in
-GitHub: (repo link here)
+GitHub: https://github.com/prarthanasubudhi/credit-card-statement-parser/
 
 ---
 
